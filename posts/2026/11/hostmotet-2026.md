@@ -1,6 +1,8 @@
 ---
 title: Höstmötet 2026
 date: 2026-11-01
+categories: []
+tags: []
 ---
 Höstmötet kommer hållas **15:e november** 2026 klockan **13:00** i sal **C4**.
 
@@ -22,7 +24,7 @@ Glöm dessutom inte att du är mer än välkommen att *skicka in motioner*. Det
 
 ## Protokoll
 
-*Kommer inom kort*
+[Protokoll höstmöte 2026](/docs/2026/12/signerad-hostmote.pdf)
 
 ## Föredragningslista
 
