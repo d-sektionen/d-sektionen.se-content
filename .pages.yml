@@ -113,6 +113,7 @@ content:
     label: Nyheter
     type: collection
     path: posts
+    large: true
     subfolders: true
     filename:
       template: "{year}/{month}/{primary}.md"
@@ -218,3 +219,4 @@ settings:
     merge: true
   commit:
     identity: user
+  cache: true
