@@ -1,7 +1,7 @@
 ---
+date: 2015-06-06
 title: Aktuella dokument
 category: Sektionen
-date: 2015-06-06
 ---
 ## Senaste
 
@@ -31,8 +31,8 @@ date: 2015-06-06
 - [Policy för inlämning av bokföringsunderlag](/docs/2025/09/Policy-Inlamning-av-bokforingsunderlag.pdf)
 - [Policy för interna äskningar](/docs/2025/09/Policy-Interna-askningar.pdf)
 - [Policy för rekrytering](/docs/2025/09/Policy-Rekrytering.pdf)
-- [Policy för självrisk & böter](/docs/2025/09/Policy-Sjalvrisk-Boter.pdf)
-- [Policy informationsspridning (senaste versionen)](https://new.d-sektionen.se/docs/informationsspridningspolicy.pdf)
+- [Policy för självrisk &amp; böter](/docs/2025/09/Policy-Sjalvrisk-Boter.pdf)
+- [Policy informationsspridning (senaste versionen)](/docs/2017/11/informationsspridningspolicy.pdf)
 - [Policy för användande av elektroniskt röstningssytem (senaste versionen)](/docs/2019/10/elektroniskrostningpolicy.pdf)
 - [Policy för datahantering](/docs/2018/05/Policy-datahantering-D-sektionen.pdf)
 - [Policy för avanmälan](/docs/2022/02/Policy-for-avanmalan.pdf)
