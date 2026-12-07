@@ -2,7 +2,9 @@
 date: 2021-04-13
 title: Protokoll styrelsemöten och sektionsmöten
 category: Sektionen
+sidebar: 5
 ---
+
 ## Sektionsmöten
 
 2026

@@ -2,7 +2,9 @@
 date: 2015-06-06
 title: Aktuella dokument
 category: Sektionen
+sitebar: 1
 ---
+
 ## Senaste
 
 - [Protokoll Styrelsemöte 2025 10 09](/docs/2025/10/Protokoll-2025-10-09.pdf)

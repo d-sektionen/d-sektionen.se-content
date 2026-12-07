@@ -2,6 +2,7 @@
 title: "Sociala medier"
 category: "Sektionen"
 date: 2018-07-16
+sidebar: 6
 ---
 
 ### D-sektionen
