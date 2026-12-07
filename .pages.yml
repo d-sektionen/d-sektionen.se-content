@@ -168,7 +168,7 @@ content:
             - name: "presentation-av-utskott-ht19"
               label: "Presentation av utskott HT19"
             - name: "rekrytering"
-              label: "— Rekrytering"
+              label: "Rekrytering"
             - name: "sektionsaktiv-i-fokus"
               label: "Sektionsaktiv i fokus"
             - name: "sektionsnyheter"
