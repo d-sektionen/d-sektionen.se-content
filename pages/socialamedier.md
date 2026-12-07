@@ -6,7 +6,7 @@ date: 2018-07-16
 
 ### D-sektionen
 
-- [Facebook-sidan "Datateknologsektionen"](https://www.facebook.com/datateknologsektionen/)
+- [Facebook-sidan "Datateknologsektionen"](https://www.facebook.com/profile.php?id=61594576509509)
 - [Facebook-gruppen "D-sektionen"](https://www.facebook.com/groups/detbasta/)
 - [Facebook-gruppen "D-sektionens köp och sälj"](https://www.facebook.com/groups/dsaljer/) 
 - [Instagram-sidan för D-sektionen](https://www.instagram.com/dsektionen/)

@@ -90,9 +90,9 @@ För att du som D-student ska få en nära kontakt med näringslivet anordnar vi
 
 ### Annonsering
 
-Vi i Näringslivsutskottet arbetar för att sprida information om lediga jobb, ex-jobb och företag till sektionens medlemmar. Håll utkik på hemsidan, i sektionens info-mejl och i sektionsrummen där vi kontinuerligt annonserar och sprider den senaste informationen.  
+Vi i Näringslivsutskottet arbetar för att sprida information om lediga jobb, ex-jobb och företag till sektionens medlemmar. Håll utkik på hemsidan, i sektionens info-mejl och i sektionsrummen där vi kontinuerligt annonserar och sprider den senaste informationen.
 
-Vi annonserar även på [vår Facebook-sida](https://www.facebook.com/datateknologsektionen). Gilla den för att ta del av allt spännande som händer!
+Vi annonserar även på [vår Facebook-sida](https://www.facebook.com/profile.php?id=61594576509509). Gilla den för att ta del av allt spännande som händer!
 
 ### Är ni intresserade av ett givande samarbete?
 
