@@ -5,7 +5,7 @@ category: Sektionen
 ---
 Hösten 2006 startade LiU upp en arbetsmiljögrupp på varje campus, bestående av arbetsmiljöombud (AMO) från varje sektion. AMO:s fungerar som en länk mellan studenterna och universitet i arbetsmiljöfrågor.
 
-#### [D-sektionens miljöplan 25/26](https://drive.google.com/file/d/1YkXMaOl1kybjy-FX02QIJSIr9ugnOPED/view?usp=sharing)
+#### [D-sektionens miljöplan 26/27](/docs/2026/10/D-sektionens-miljoplan-26_27.pdf)
 
 ## Vad är arbetsmiljö?
 
