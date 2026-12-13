@@ -4,7 +4,6 @@ title: Protokoll styrelsemöten och sektionsmöten
 category: Sektionen
 sidebar: 5
 ---
-
 ## Sektionsmöten
 
 2026
@@ -149,7 +148,7 @@ sidebar: 5
 
 ### 26/27
 
-- [Protokoll 2026-10-06](/docs/2026/10/Protokoll-2026-10-06.pdf)
+- [Protokoll 2026-12-01](/docs/2026/12/protokoll-2026-12-01.pdf)
 - [Protokoll 2026-09-24](/docs/2026/10/Protokoll-2026-09-24.pdf) ([Uppdaterad version med korrigerad information](/docs/2026/10/Revidering-2026-09-24.pdf))
 - [Protokoll 2026-09-02](/docs/2026/09/26-09-02.pdf)
 - [Protokoll 2026-07-27](/docs/2026/08/2026-07-27.pdf)
